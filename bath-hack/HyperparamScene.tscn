@@ -1,0 +1,209 @@
+[gd_scene format=3 uid="uid://bbkp5xbcf0bhd"]
+
+[ext_resource type="Script" uid="uid://blat5w61wh32w" path="res://hyperparam_scene.gd" id="1_1ajk2"]
+[ext_resource type="Texture2D" uid="uid://bjualq83sv6m7" path="res://assets/add_button.png" id="1_gkkeg"]
+[ext_resource type="Texture2D" uid="uid://dpf2ej3kq6oh3" path="res://assets/add_button_pressed.png" id="2_1ajk2"]
+[ext_resource type="Script" uid="uid://5sh2ei03a42l" path="res://nn_visual.gd" id="4_ulsjn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xuvrb"]
+bg_color = Color(0.99081737, 0.73867816, 0.48132002, 1)
+border_width_left = 70
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_bottom_left = 8
+expand_margin_left = 70.0
+expand_margin_top = 8.0
+expand_margin_bottom = 8.0
+
+[node name="HyperparamScene" type="Control" unique_id=1493064803]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1ajk2")
+metadata/_edit_horizontal_guides_ = [152.0]
+
+[node name="background" type="ColorRect" parent="." unique_id=648148920]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1789830937]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 120.0
+offset_right = 152.0
+offset_bottom = 164.2545
+scale = Vector2(10.726614, 4.8808594)
+color = Color(0.7490196, 1, 1, 1)
+
+[node name="TextEdit" type="TextEdit" parent="." unique_id=570688963]
+layout_mode = 0
+offset_left = 8.0
+offset_top = -168.0
+offset_right = 136.0
+offset_bottom = -96.0
+text = "Hello"
+
+[node name="SliderVBox" type="VBoxContainer" parent="." unique_id=548632389]
+layout_mode = 0
+offset_left = 187.0
+offset_top = 139.0
+offset_right = 539.0
+offset_bottom = 314.0
+
+[node name="MarginContainer1" type="MarginContainer" parent="SliderVBox" unique_id=1311591436]
+layout_mode = 2
+theme_override_constants/margin_bottom = 10
+
+[node name="HSlider" type="HSlider" parent="SliderVBox/MarginContainer1" unique_id=851552317]
+layout_mode = 2
+theme_override_styles/slider = SubResource("StyleBoxFlat_xuvrb")
+min_value = 1.0
+max_value = 10.0
+value = 1.0
+
+[node name="Label" type="Label" parent="SliderVBox/MarginContainer1/HSlider" unique_id=10481071]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = -66.0
+offset_top = -3.0
+offset_right = -10.0
+offset_bottom = 20.0
+text = "Layer 0"
+
+[node name="MarginContainer2" type="MarginContainer" parent="SliderVBox" unique_id=1072495135]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_bottom = 10
+
+[node name="HSlider2" type="HSlider" parent="SliderVBox/MarginContainer2" unique_id=1289984920]
+layout_mode = 2
+theme_override_styles/slider = SubResource("StyleBoxFlat_xuvrb")
+min_value = 1.0
+max_value = 10.0
+value = 1.0
+
+[node name="Label" type="Label" parent="SliderVBox/MarginContainer2/HSlider2" unique_id=615868620]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = -66.0
+offset_top = -3.0
+offset_right = -10.0
+offset_bottom = 20.0
+text = "Layer 1"
+
+[node name="MarginContainer3" type="MarginContainer" parent="SliderVBox" unique_id=1975991676]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_bottom = 10
+
+[node name="HSlider3" type="HSlider" parent="SliderVBox/MarginContainer3" unique_id=1091943095]
+layout_mode = 2
+theme_override_styles/slider = SubResource("StyleBoxFlat_xuvrb")
+min_value = 1.0
+max_value = 10.0
+value = 1.0
+
+[node name="Label" type="Label" parent="SliderVBox/MarginContainer3/HSlider3" unique_id=1773601216]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = -66.0
+offset_top = -3.0
+offset_right = -10.0
+offset_bottom = 20.0
+text = "Layer 3"
+
+[node name="MarginContainer4" type="MarginContainer" parent="SliderVBox" unique_id=743894427]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_bottom = 10
+
+[node name="HSlider4" type="HSlider" parent="SliderVBox/MarginContainer4" unique_id=241679292]
+layout_mode = 2
+theme_override_styles/slider = SubResource("StyleBoxFlat_xuvrb")
+min_value = 1.0
+max_value = 10.0
+value = 1.0
+
+[node name="Label" type="Label" parent="SliderVBox/MarginContainer4/HSlider4" unique_id=2068459523]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = -66.0
+offset_top = -3.0
+offset_right = -10.0
+offset_bottom = 20.0
+text = "Layer 4"
+
+[node name="LayerButton" type="TextureButton" parent="." unique_id=1169061909]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 264.0
+offset_right = 360.0
+offset_bottom = 376.0
+scale = Vector2(0.4456957, 0.4456957)
+texture_normal = ExtResource("1_gkkeg")
+texture_pressed = ExtResource("2_1ajk2")
+texture_hover = ExtResource("1_gkkeg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="LayerButton" unique_id=2014053870]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_top = 107.696815
+offset_right = 161.54517
+offset_bottom = 149.69681
+theme_override_font_sizes/font_size = 30
+text = "Add layer"
+
+[node name="LayerKillerButton" type="TextureButton" parent="." unique_id=1554728340]
+modulate = Color(0.94353, 0, 0.07618637, 1)
+layout_mode = 0
+offset_left = 376.0
+offset_top = 264.0
+offset_right = 488.0
+offset_bottom = 376.0
+scale = Vector2(0.4456957, 0.4456957)
+texture_normal = ExtResource("1_gkkeg")
+texture_pressed = ExtResource("2_1ajk2")
+texture_hover = ExtResource("1_gkkeg")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="LayerKillerButton" unique_id=613156687]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.64100003
+anchor_top = 0.9620001
+anchor_right = -0.64100003
+anchor_bottom = 0.9620001
+offset_left = -0.005859375
+offset_top = -0.047210693
+offset_right = 256.99414
+offset_bottom = 41.952797
+theme_override_font_sizes/font_size = 30
+text = "Remove last layer"
+
+[node name="NN_visual" type="Control" parent="." unique_id=1435203566]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("4_ulsjn")
+max_y = 100
+max_x = 1024
+
+[connection signal="draw" from="." to="." method="_on_draw"]
+[connection signal="value_changed" from="SliderVBox/MarginContainer1/HSlider" to="." method="_on_h_slider_value_changed"]
+[connection signal="value_changed" from="SliderVBox/MarginContainer2/HSlider2" to="." method="_on_h_slider_2_value_changed"]
+[connection signal="value_changed" from="SliderVBox/MarginContainer3/HSlider3" to="." method="_on_h_slider_3_value_changed"]
+[connection signal="value_changed" from="SliderVBox/MarginContainer4/HSlider4" to="." method="_on_h_slider_4_value_changed"]
+[connection signal="button_down" from="LayerButton" to="." method="_on_layer_button_button_down"]
+[connection signal="button_down" from="LayerButton" to="LayerButton" method="_on_button_down"]
+[connection signal="button_down" from="LayerKillerButton" to="." method="_on_layer_killer_button_down"]
